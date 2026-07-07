@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REXA VPN - پنل کنترل</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🌐 REXA VPN</h1>
+            <p>Cloudflare Free IPs Auto-Update</p>
+        </header>
+
+        <!-- Status Card -->
+        <section class="card status-card">
+            <h2>وضعیت اتصال</h2>
+            <div id="connectionStatus" class="status-indicator">
+                <span class="dot" id="statusDot"></span>
+                <span id="statusText">بررسی وضعیت...</span>
+            </div>
+            <div class="status-details">
+                <p>آخرین بروزرسانی: <span id="lastUpdate">-</span></p>
+                <p>IP‌های IPv4: <span id="ipv4Count">-</span></p>
+                <p>IP‌های IPv6: <span id="ipv6Count">-</span></p>
+            </div>
+        </section>
+
+        <!-- Control Buttons -->
+        <section class="card control-card">
+            <h2>کنترل</h2>
+            <div class="button-group">
+                <button id="connectBtn" class="btn btn-connect">
+                    <span>🟢</span> اتصال
+                </button>
+                <button id="disconnectBtn" class="btn btn-disconnect">
+                    <span>🔴</span> قطع اتصال
+                </button>
+            </div>
+        </section>
+
+        <!-- Stats -->
+        <section class="card stats-card">
+            <h2>آمار</h2>
+            <div class="stats-grid">
+                <div class="stat">
+                    <span class="stat-value" id="connectCount">0</span>
+                    <span class="stat-label">اتصالات</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value" id="reconnectCount">0</span>
+                    <span class="stat-label">بازاتصالات</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value" id="uptime">0h</span>
+                    <span class="stat-label">زمان اجرا</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Settings -->
+        <section class="card settings-card">
+            <h2>تنظیمات</h2>
+            <div class="setting-item">
+                <label>
+                    <input type="checkbox" id="autoStartCheck" checked>
+                    <span>راه‌اندازی خودکار</span>
+                </label>
+            </div>
+            <div class="setting-item">
+                <label>
+                    <input type="checkbox" id="autoUpdateCheck" checked>
+                    <span>بروزرسانی خودکار IP‌های (هر 1 دقیقه)</span>
+                </label>
+            </div>
+            <div class="setting-item">
+                <label>
+                    <input type="checkbox" id="loggingCheck" checked>
+                    <span>فعال کردن لاگ</span>
+                </label>
+            </div>
+        </section>
+
+        <!-- Logs -->
+        <section class="card logs-card">
+            <h2>لاگ‌های سیستم</h2>
+            <div id="logContainer" class="log-container">
+                <p>صبر کن...</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build
+dist/
+build/
+*.exe
+*.msi
+
+# Cache
+.cache/
+.DS_Store
+Thumbs.db
+
+# Data
+data/
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Misc
+.DS_Store
+.AppleDouble
+.LSOverride

@@ -1,0 +1,12 @@
+{
+  "autoStart": true,
+  "autoUpdate": true,
+  "updateInterval": 60000,
+  "ipListUrl": "https://api.cloudflare.com/client/v4/ips",
+  "proxyPort": 8888,
+  "dashboardPort": 8080,
+  "reconnectDelay": 5000,
+  "maxRetries": 3,
+  "enableLogging": true,
+  "logPath": "./logs"
+}
